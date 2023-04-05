@@ -1,0 +1,22 @@
+# Environment artifacts
+.env
+# Bytecode and caches
+__pycache__/
+*.pyc
+# OS junk
+.DS_Store
+
+# Editor/IDE
+.vscode/
+.idea/
+
+# Logs and temporary outputs
+*.log
+tmp/
+
+# Generated documentation
+docs/
+build/
+
+# AGENTS guidance
+AGENTS.md
