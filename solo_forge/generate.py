@@ -1,37 +1,18 @@
 """Generate SoloForge ideas from a lightweight catalog."""
 
 import argparse
-from dataclasses import dataclass
 from random import choice
 from textwrap import dedent
 
-
-@dataclass
-class SoloIdea:
-    title: str
-    category: str
-    description: str
-
-
-IDEA_CATALOG = [
-    SoloIdea(
-        title="SoloForge time capsule",
-        category="tooling",
-        description="Build a CLI that saves snippets of idea drafts so they stay discoverable later."
-    ),
-    SoloIdea(
-        title="Signal Drift bot",
-        category="web3",
-        description="Monitor on-chain memos and surface the most playful stories for a micro-blog."
-    ),
-]
+from .catalog import IdeaEntry, load_catalog
 
 
 def choose_idea(category=None):
+    catalog = load_catalog()
     if category:
-        filtered = [idea for idea in IDEA_CATALOG if idea.category == category]
-        return choice(filtered) if filtered else choice(IDEA_CATALOG)
-    return choice(IDEA_CATALOG)
+        filtered = [idea for idea in catalog if idea.category == category]
+        return choice(filtered) if filtered else choice(catalog)
+    return choice(catalog)
 
 
 def generate_idea(category=None, tone=None):

@@ -1,0 +1,32 @@
+[
+  {
+    "title": "SoloForge time capsule",
+    "category": "tooling",
+    "description": "Build a CLI that saves snippets of idea drafts so they stay discoverable later."
+  },
+  {
+    "title": "Signal Drift bot",
+    "category": "web3",
+    "description": "Monitor on-chain memos and surface the most playful stories for a micro-blog."
+  },
+  {
+    "title": "Morning Checkpoint",
+    "category": "web2",
+    "description": "A lightweight daily dashboard that highlights which side projects got love last week."
+  },
+  {
+    "title": "Orbit Task Painter",
+    "category": "tooling",
+    "description": "Color-code your tasks by energy level and let a script suggest the next best focus slot."
+  },
+  {
+    "title": "Node Garden",
+    "category": "web3",
+    "description": "Map NFTs that share a theme and schedule short creative prompts tied to the collection."
+  },
+  {
+    "title": "Drift Lab Notes",
+    "category": "web2",
+    "description": "Capture experiment notes with status tags so you can resume your solo labs quickly."
+  }
+]
