@@ -14,8 +14,6 @@ __pycache__/
 *.log
 tmp/
 
-# Generated documentation
-docs/
 build/
 
 # AGENTS guidance
