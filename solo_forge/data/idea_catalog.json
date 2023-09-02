@@ -25,6 +25,16 @@
     "description": "Map NFTs that share a theme and schedule short creative prompts tied to the collection."
   },
   {
+    "title": "Quiet Sprint Prompt",
+    "category": "tooling",
+    "description": "A prompt generator that picks a tiny coding experiment and the tech stack for the next quiet sprint."
+  },
+  {
+    "title": "Nonce Archive",
+    "category": "web3",
+    "description": "Log personal on-chain notes and mark them with the nonce used so the memory stays tied to a block."
+  },
+  {
     "title": "Drift Lab Notes",
     "category": "web2",
     "description": "Capture experiment notes with status tags so you can resume your solo labs quickly."

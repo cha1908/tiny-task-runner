@@ -22,3 +22,7 @@ solo_forge/workflow/      # notes, templates, and logs
 ## Workflow
 - Work in small slices, commit often, and let the catalog evolve with every push.
 - Keep each iteration narrative, explaining what changed and why in the git commits.
+
+## Tools
+- `scripts/seed_catalog.py` prints a catalog summary and spits out a JSON snippet to drop into `solo_forge/data/idea_catalog.json`.
+- `docs/usage.md` keeps the daily CLI cues in one place so I can bootstrap a coding session quickly.
